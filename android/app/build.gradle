@@ -87,14 +87,16 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.mycalculator"
+    namespace "com.pulakbagaria.mycalculator"
+    compileSdk = 35   // 🔥 bump this up
+
     defaultConfig {
-        applicationId 'com.pulakbagaria.mycalculator'
-        minSdkVersion rootProject.ext.minSdkVersion
-        targetSdkVersion rootProject.ext.targetSdkVersion
+        applicationId = "com.pulakbagaria.mycalculator"
+        minSdk = 24
+        targetSdk = 34
         versionCode 1
-        versionName "1.0.0"
-    }
+        versionName "1.0"
+}
     signingConfigs {
         debug {
             storeFile file('debug.keystore')
